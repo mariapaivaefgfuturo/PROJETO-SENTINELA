@@ -1,0 +1,196 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    position: relative;
+    overflow-x: hidden;
+    background-color: #3aa5ad;
+    background-image:
+        radial-gradient(circle at 15% 15%, rgba(166, 232, 235, 0.55), transparent 45%),
+        radial-gradient(circle at 85% 20%, rgba(43, 138, 146, 0.5), transparent 50%),
+        linear-gradient(160deg, #56b9c0 0%, #3aa5ad 52%, #2a8b94 100%),
+        url(sentinela.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: 'Poppins', sans-serif;
+    color: #0b2226;
+    padding: 28px 14px;
+}
+
+/* Orbes decorativos suaves no fundo como na referência */
+body::before,
+body::after {
+    content: "";
+    position: fixed;
+    border-radius: 50%;
+    pointer-events: none;
+    z-index: 0;
+}
+
+body::before {
+    width: 340px;
+    height: 340px;
+    top: -90px;
+    left: 16%;
+    background: radial-gradient(circle at 35% 35%, rgba(226, 250, 251, 0.42), rgba(143, 217, 222, 0.08) 70%);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+body::after {
+    width: 680px;
+    height: 680px;
+    bottom: -360px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: radial-gradient(circle at 50% 20%, rgba(214, 247, 248, 0.48), rgba(122, 206, 212, 0.12) 72%);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+}
+
+.painel-prescricao {
+    position: relative;
+    z-index: 1;
+    max-width: 980px;
+    background: linear-gradient(180deg, rgba(188, 238, 240, 0.42) 0%, rgba(154, 222, 226, 0.34) 100%);
+    padding: 32px;
+    border-radius: 36px;
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    border: 1.5px solid rgba(255, 255, 255, 0.48);
+    box-shadow:
+        0 24px 50px rgba(8, 52, 58, 0.22),
+        inset 0 1px 1px rgba(255, 255, 255, 0.55);
+}
+
+.cabecalho-prescricao {
+    color: #0b2226;
+    text-align: center;
+    background: linear-gradient(90deg, rgba(133, 198, 203, 0.88) 0%, rgba(226, 247, 248, 0.94) 100%);
+    border: 1.5px solid rgba(255, 255, 255, 0.65);
+    border-radius: 30px;
+    box-shadow: 0 10px 24px rgba(10, 62, 68, 0.12);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 18px 24px;
+}
+
+.cabecalho-prescricao h2 {
+    font-weight: 700;
+    font-size: 1.75rem;
+    color: #0b2226;
+}
+
+.cabecalho-prescricao p {
+    color: rgba(11, 34, 38, 0.78);
+    font-weight: 500;
+    font-size: 0.95rem;
+}
+
+.card-vidro {
+    background: linear-gradient(180deg, rgba(183, 235, 237, 0.52) 0%, rgba(157, 223, 226, 0.44) 100%);
+    border-radius: 26px;
+    border: 1.5px solid rgba(255, 255, 255, 0.42);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    box-shadow: 0 10px 24px rgba(10, 62, 68, 0.08);
+    color: #0b2226;
+}
+
+.titulo-secao {
+    font-weight: 700;
+    color: #0b2226;
+}
+
+.form-label {
+    font-weight: 600;
+    font-size: 0.92rem;
+    color: #0b2226;
+    margin-bottom: 6px;
+}
+
+.form-control,
+.form-select {
+    border-radius: 16px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    padding: 10px 16px;
+    background-color: rgba(122, 181, 186, 0.58);
+    color: #0b2226;
+    font-weight: 500;
+    transition: all 0.22s ease;
+    box-shadow: inset 0 1px 3px rgba(11, 34, 38, 0.08);
+}
+
+textarea.form-control {
+    border-radius: 18px;
+}
+
+.form-control::placeholder {
+    color: rgba(255, 255, 255, 0.78);
+    font-weight: 400;
+}
+
+.form-control:hover,
+.form-select:hover {
+    background-color: rgba(110, 173, 179, 0.72);
+    border-color: rgba(255, 255, 255, 0.45);
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: rgba(235, 251, 252, 0.88);
+    color: #0b2226;
+    border-color: rgba(255, 255, 255, 0.8);
+    box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.35);
+    outline: none;
+}
+
+.btn-registrar {
+    color: #ffffff;
+    background-color: #050505;
+    border-radius: 999px;
+    border: none;
+    transition: all 0.22s ease;
+    padding: 12px 24px;
+    font-size: 0.98rem;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.2);
+}
+
+.btn-registrar:hover {
+    transform: translateY(-1px) scale(1.01);
+    background-color: #161a1b;
+    color: #ffffff;
+}
+
+.alert {
+    border-radius: 18px;
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    backdrop-filter: blur(6px);
+    font-weight: 500;
+    font-size: 0.9rem;
+}
+
+.lista-regras li {
+    margin-bottom: 7px;
+    font-size: 0.92rem;
+}
+
+.lista-regras li:last-child {
+    margin-bottom: 0;
+}
+
+.historico {
+    background-color: rgba(238, 251, 252, 0.65);
+    padding: 14px 18px;
+    border-radius: 18px;
+    margin-top: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    border-left: 5px solid #247f87;
+    color: #0b2226;
+}

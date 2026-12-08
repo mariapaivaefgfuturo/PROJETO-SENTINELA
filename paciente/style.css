@@ -1,0 +1,162 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    margin: 0;
+    background-image: url(sentinela.png);
+    font-family: 'Poppins', sans-serif;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #0d2b2e;
+}
+
+.pagina-wrap {
+    width: 100%;
+    padding: 32px 16px;
+    display: flex;
+    justify-content: center;
+}
+
+form {
+    width: 100%;
+    max-width: 620px;
+}
+
+#maior {
+    background-color: rgba(178, 232, 232, 0.32);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    border-radius: 37px;
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.18);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    padding: 24px;
+    margin: 0;
+}
+
+#titulo {
+    background-image: linear-gradient(90deg, rgba(112, 185, 191, 0.85), rgba(228, 246, 247, 0.95));
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    border-radius: 32px;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.1);
+    padding: 16px 20px;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+#titulo h1 {
+    margin: 0;
+    font-size: 1.65rem;
+    font-weight: 700;
+    color: #0d2b2e;
+}
+
+#legenda1 {
+    margin-top: 4px;
+}
+
+#legenda1 legend {
+    float: none;
+    width: auto;
+    padding: 0;
+    margin: 0 auto;
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: rgba(13, 43, 46, 0.82);
+}
+
+#paba,
+#saba {
+    background-color: rgba(168, 226, 228, 0.45);
+    border: 1px solid rgba(255, 255, 255, 0.32);
+    border-radius: 28px;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+    backdrop-filter: blur(8px);
+    -webkit-backdrop-filter: blur(8px);
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+#saba {
+    margin-bottom: 0;
+}
+
+#legenda2,
+#legenda3 {
+    display: inline-block;
+    background-image: linear-gradient(90deg, rgba(112, 185, 191, 0.85), rgba(228, 246, 247, 0.95));
+    border: 1px solid rgba(255, 255, 255, 0.45);
+    border-radius: 20px;
+    padding: 4px 14px;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #0d2b2e;
+}
+
+.campo {
+    margin-bottom: 14px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 0.98rem;
+    font-weight: 500;
+    color: #0d2b2e;
+}
+
+input {
+    width: 100%;
+    padding: 10px 16px;
+    background-color: rgba(115, 178, 184, 0.55);
+    color: #0d2b2e;
+    border: none;
+    border-radius: 26px;
+    outline: none;
+    font-family: 'Poppins', sans-serif;
+    font-size: 0.95rem;
+    transition: all 0.25s ease-in-out;
+    box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.06);
+}
+
+input::placeholder {
+    color: rgba(13, 43, 46, 0.58);
+}
+
+input:hover {
+    background-color: rgba(115, 178, 184, 0.72);
+    box-shadow: 0 0 8px rgba(255, 255, 255, 0.65);
+}
+
+input:focus {
+    background-color: rgba(255, 255, 255, 0.78);
+    color: #0d2b2e;
+    box-shadow: 0 0 0 3px rgba(64, 161, 168, 0.45);
+}
+
+#finalizar {
+    margin-top: 18px;
+    padding: 14px 20px;
+    background-color: #050505;
+    border-radius: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 1.05rem;
+    font-weight: 600;
+    transition: all 0.25s ease-in-out;
+}
+
+#finalizar:hover {
+    transform: scale(1.02);
+    background-color: #1c2426;
+    color: #ffffff;
+}

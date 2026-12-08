@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="style.css">
+    <title>Prescrição Cardiológica — Instituto do Coração</title>
+    <link rel="shortcut icon" href="/Projeto Sentinela/favicon.ico" type="image/x-icon">
+    <link href="https://fonts.cdnfonts.com/css/poppins" rel="stylesheet">
+</head>
+<body>
+
+<div class="container painel-prescricao mt-4 mb-5">
+
+    <div class="text-center cabecalho-prescricao mb-4">
+        <h2 class="m-0">Prescrição Médica — Cardiologia Hospitalar</h2>
+        <p class="m-0 mt-1">Unidade Coronariana (UCO) • Controle Hemodinâmico e Terapêutica Cardiovascular</p>
+    </div>
+
+    <!-- IDENTIFICAÇÃO RÁPIDA DO PACIENTE -->
+    <div class="card card-vidro p-3 mb-4">
+        <div class="row align-items-center text-center text-md-start">
+            <div class="col-md-4 mb-2 mb-md-0">
+                <small class="text-muted d-block">Paciente / Prontuário</small>
+                <strong>João Carlos da Silva • #45892</strong>
+            </div>
+            <div class="col-md-3 mb-2 mb-md-0">
+                <small class="text-muted d-block">Setor / Leito</small>
+                <strong>UCO — Leito 04</strong>
+            </div>
+            <div class="col-md-5">
+                <small class="text-muted d-block">Diagnóstico Principal</small>
+                <strong>Síndrome Coronariana Aguda (SCA) / Pós-Angioplastia</strong>
+            </div>
+        </div>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-md-7">
+            <div class="card card-vidro p-4">
+                <h5 class="mb-3 titulo-secao">Nova Prescrição Cardiovascular</h5>
+
+                <div class="row">
+                    <div class="col-md-8 mb-3">
+                        <label class="form-label">Fármaco Cardiovascular:</label>
+                        <input type="text" class="form-control" placeholder="Ex: Clopidogrel, Amiodarona, Noradrenalina ou AAS">
+                    </div>
+                    <div class="col-md-4 mb-3">
+                        <label class="form-label">Classe Terapêutica:</label>
+                        <select class="form-select">
+                            <option selected disabled>Selecione</option>
+                            <option>Antiagregante / Anticoagulante</option>
+                            <option>Betabloqueador</option>
+                            <option>IECA / BRA / INRA</option>
+                            <option>Antiarrítmico</option>
+                            <option>Droga Vasoativa (DVA)</option>
+                            <option>Diurético / Estatina</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Dosagem / Concentração:</label>
+                        <input type="text" class="form-control" placeholder="Ex: 75 mg ou 5 mcg/kg/min">
+                    </div>
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Posologia / Frequência:</label>
+                        <input type="text" class="form-control" placeholder="Ex: 1x/dia, 12/12h ou Infusão Contínua">
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Via de Administração:</label>
+                        <select class="form-select">
+                            <option selected disabled>Selecione</option>
+                            <option>Oral (VO)</option>
+                            <option>Sublingual (SL)</option>
+                            <option>Intravenosa — Bolus (IV)</option>
+                            <option>Intravenosa — Bomba de Infusão (BIC)</option>
+                            <option>Subcutânea (SC)</option>
+                            <option>Transdérmica (Adesivo)</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6 mb-3">
+                        <label class="form-label">Duração do Protocolo (dias):</label>
+                        <input type="number" class="form-control" placeholder="Ex: 7">
+                    </div>
+                </div>
+
+                <div class="mb-3">
+                    <label class="form-label">Parâmetros de Monitorização / Critérios de Suspensão:</label>
+                    <textarea class="form-control" rows="3" placeholder="Ex: Manter PAM > 65 mmHg. Suspender se FC < 55 bpm ou PAS < 90 mmHg e comunicar plantonista."></textarea>
+                </div>
+
+                <div class="mb-4">
+                    <label class="form-label">Assinatura e Carimbo do Cardiologista:</label>
+                    <input type="text" class="form-control" placeholder="Dr(a). Nome Completo - CRM / RQE Cardiologia">
+                </div>
+
+                <a href="/Projeto Sentinela/medico/index.html" class="btn btn-registrar w-100">
+                    <strong>Assinar e Registrar Prescrição</strong>
+                </a>
+            </div>
+        </div>
+
+        <!-- ALERTAS E REGRAS -->
+        <div class="col-md-5">
+
+            <!-- Alertas -->
+            <div class="card card-vidro p-4 mb-4">
+                <h6 class="titulo-secao mb-3">Alertas Clínicos e Hemodinâmicos</h6>
+
+                <div class="alert alert-danger">
+                    <strong>Alergia / Contraindicação:</strong> Broncoespasmo grave (evitar betabloqueador não seletivo) e reação prévia a contraste iodado.
+                </div>
+
+                <div class="alert alert-warning">
+                    <strong>Risco de Interação / Sangramento:</strong> Dupla antiagregação plaquetária (DAPT) em curso — vigiar sinais de sangramento ativo e função renal.
+                </div>
+
+                <div class="alert alert-info mb-0">
+                    <strong>Sinais Vitais Atuais:</strong> PA: 118/76 mmHg | FC: 68 bpm | SpO₂: 97% | Ritmo Sinusal.
+                </div>
+            </div>
+
+            <!-- Regras -->
+            <div class="card card-vidro p-4">
+                <h6 class="titulo-secao mb-3">Protocolos da Unidade Cardiológica</h6>
+                <ul class="mb-0 lista-regras">
+                    <li>Aferir FC e PA antes de administrar anti-hipertensivos e betabloqueadores</li>
+                    <li>Validar intervalo QTc no ECG antes de iniciar antiarrítmicos</li>
+                    <li>Conferir RNI, plaquetas, K⁺ e creatinina para anticoagulantes e IECA</li>
+                    <li>Dupla checagem obrigatória em Bomba de Infusão (DVA e Heparina)</li>
+                    <li>Registrar CRM e RQE do cardiologista responsável</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <!-- HISTÓRICO -->
+    <div class="card card-vidro p-4 mt-4">
+        <h5 class="titulo-secao mb-3">Prescrições Vigentes e Histórico Cardiovascular</h5>
+
+        <div class="historico mb-3">
+            <strong>Ácido Acetilsalicílico (AAS) 100mg + Clopidogrel 75mg</strong><br>
+            1x ao dia (após almoço) | Via Oral | Uso contínuo (Protocolo Pós-Stent)<br>
+            <small>Dr. Ricardo Mendes - CRM 12345 / RQE 4512 (Cardiologia Intervencionista)</small>
+        </div>
+
+        <div class="historico mb-3">
+            <strong>Enoxaparina Sódica 60mg</strong><br>
+            12/12h | Via Subcutânea | 5 dias (Anticoagulação plena — ajustada ao peso)<br>
+            <small>Dr. Ricardo Mendes - CRM 12345 / RQE 4512</small>
+        </div>
+
+        <div class="historico mb-3">
+            <strong>Carvedilol 12,5mg</strong><br>
+            12/12h | Via Oral | Uso contínuo (Remodelamento ventricular / IC)<br>
+            <small>Dra. Helena Costa - CRM 67890 / RQE 8890 (Cardiologia Clínica)</small>
+        </div>
+
+        <div class="historico">
+            <strong>Rosuvastatina 20mg</strong><br>
+            1x ao dia (à noite) | Via Oral | Uso contínuo (Controle lipídico intensivo)<br>
+            <small>Dra. Helena Costa - CRM 67890 / RQE 8890</small>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>

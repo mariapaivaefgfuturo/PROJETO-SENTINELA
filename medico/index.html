@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.cdnfonts.com/css/poppins" rel="stylesheet">
+    <link rel="shortcut icon" href="/Projeto Sentinela/favicon.ico" type="image/x-icon">
+    <title>Tela 5 — Atendimento Cardiológico</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+
+    <div id="maior" class="py-4 px-2">
+        <div class="container painel-principal mt-3 mb-5">
+
+            <!-- Cabeçalho institucional da clínica cardiológica -->
+            <div class="text-center mb-4 cabecalho-box">
+                <h1 class="m-0">CardioCor — Instituto do Coração</h1>
+                <p class="m-0 mt-1">Módulo: Atendimento Médico Cardiológico</p>
+            </div>
+
+            <!-- Dados do Paciente -->
+            <div class="card-box shadow meir">
+                <h3>Prontuário Cardiológico do Paciente</h3>
+
+                <div class="row">
+                    <div class="col-md-6">
+                        <p><strong>Nome:</strong> Carlos Eduardo Mendes</p>
+                        <p><strong>CPF:</strong> 123.456.789-00</p>
+                        <p><strong>Data de Nascimento:</strong> 15/05/1968</p>
+                        <p><strong>Tipo Sanguíneo:</strong> O+</p>
+                    </div>
+
+                    <div class="col-md-6">
+                        <p><strong>Sexo:</strong> Masculino</p>
+                        <p><strong>Telefone:</strong> (61) 99999-9999</p>
+                        <p><strong>Convênio:</strong> Unimed / Particular</p>
+                        
+                    </div>
+                </div>
+            </div>
+
+            <!-- Ficha de Avaliação Cardiológica -->
+            <div class="card-box shadow ficha">
+                <h3>Registro de Consulta Cardiológica</h3>
+
+                <div class="campo">
+                    <label>CRM / RQE do Cardiologista:</label>
+                    <input type="text" placeholder="Digite o CRM e o RQE (Especialidade em Cardiologia)">
+                </div>
+
+                <!-- Sinais Vitais Cardiovasculares (Essencial em Cardiologia) -->
+                <div class="campo">
+                    <label>Sinais Vitais e Parâmetros Hemodinâmicos:</label>
+                    <div class="row g-2">
+                        <div class="col-md-3">
+                            <input type="text" class="form-control" placeholder="PA (ex.: 130/85 mmHg)">
+                        </div>
+                        <div class="col-md-3">
+                            <input type="text" class="form-control" placeholder="FC (ex.: 78 bpm)">
+                        </div>
+                        <div class="col-md-3">
+                            <input type="text" class="form-control" placeholder="SatO₂ (ex.: 98%)">
+                        </div>
+                        <div class="col-md-3">
+                            <input type="text" class="form-control" placeholder="IMC (ex.: 26,4 kg/m²)">
+                        </div>
+                    </div>
+                </div>
+
+                <div class="campo">
+                    <label>Queixa Principal Cardiovascular:</label>
+                    <textarea rows="2" placeholder="Descreva o motivo da consulta (ex.: precordialgia/dor torácica, dispneia aos esforços, palpitações, síncope, edema de membros inferiores)."></textarea>
+                </div>
+
+                <div class="campo">
+                    <label>Tempo de Evolução e Características dos Sintomas:</label>
+                    <textarea rows="2" placeholder="Início, duração, fatores desencadeantes (esforço físico, estresse, repouso) e fatores de alívio."></textarea>
+                </div>
+
+                <div class="campo">
+                    <label>Antecedentes Cardiovasculares e Comorbidades:</label>
+                    <textarea rows="2" placeholder="Histórico de IAM (infarto), angioplastia, cirurgia de revascularização, insuficiência cardíaca, valvulopatias, AVC, HAS, DM2 ou dislipidemia."></textarea>
+                </div>
+
+                <div class="campo">
+                    <label>Histórico Familiar de Doença Arterial Coronariana (DAC):</label>
+                    <textarea rows="2" placeholder="Casos na família de infarto precoce, morte súbita, miocardiopatias ou arritmias hereditárias."></textarea>
+                </div>
+
+                <div class="campo">
+                    <label>Estratificação de Fatores de Risco Cardiovascular:</label>
+                    <textarea rows="2" placeholder="Hipertensão arterial, diabetes mellitus, dislipidemia, tabagismo (anos/maço), sedentarismo, obesidade abdominal ou apneia do sono."></textarea>
+                </div>
+
+                <div class="campo">
+                    <label>Medicações Cardiovasculares em Uso:</label>
+                    <textarea rows="2" placeholder="Ex.: anti-hipertensivos (IECA/BRA, betabloqueadores), antiagregantes plaquetários (AAS, clopidogrel), anticoagulantes, estatinas, diuréticos."></textarea>
+                </div>
+
+                <div class="campo">
+                    <label>Alergias Medicamentosas e Contraindicações:</label>
+                    <textarea rows="2" placeholder="Alergia a contraste iodado, AAS, anti-inflamatórios, antibióticos ou outras substâncias."></textarea>
+                </div>
+
+                <div class="campo">
+                    <label>Exame Físico Cardiovascular (Ausculta e Pulsos):</label>
+                    <textarea rows="2" placeholder="Ritmo cardíaco (RCR 2T), presença de sopros, bulhas acessórias (B3/B4), turgência jugular, perfusão periférica e pulsos arteriais."></textarea>
+                </div>
+
+                <div class="campo">
+                    <label>Laudo do Eletrocardiograma (ECG de 12 Derivações):</label>
+                    <textarea rows="2" placeholder="Ritmo sinusal, frequência, eixo elétrico, alterações de segmento ST / onda T, bloqueios de ramo ou sobrecargas cavitárias."></textarea>
+                </div>
+
+                <div class="campo">
+                    <label>Exames Cardiológicos Complementares e Laboratoriais:</label>
+                    <textarea rows="2" placeholder="Ecocardiograma transtorácico (FEVE%), Teste Ergométrico, Holter 24h, MAPA, Cintilografia, Troponina, BNP, Perfil Lipídico, HbA1c."></textarea>
+                </div>
+
+                <div class="campo">
+                    <label>Hipótese Diagnóstica e Conduta Terapêutica:</label>
+                    <textarea rows="2" placeholder="CID-10, ajuste medicamentoso, solicitação de exames invasivos/não invasivos e orientações de retorno."></textarea>
+                </div>
+
+                <div class="botoes">
+                    <button type="submit" class="btn-salvar">Salvar Prontuário Cardiológico</button>
+                    <button type="button" class="btn-secundario">Cancelar</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
